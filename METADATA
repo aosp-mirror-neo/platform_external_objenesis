@@ -1,11 +1,12 @@
 name: "objenesis"
 description: "Objenesis is a library dedicated to bypass the constructor when creating an object. On any JVM there is."
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/easymock/objenesis"
+    version: "4e93f7a3fe0df6ded14f0dce99a6365b880aabe0"
+    closest_version: "2.5"
   }
-  version: "2.5"
   license_type: NOTICE
   last_upgrade_date {
     year: 2017
